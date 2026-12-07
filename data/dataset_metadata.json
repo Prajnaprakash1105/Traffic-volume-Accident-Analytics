@@ -1,0 +1,18 @@
+{
+  "traffic": {
+    "dataset_name": "Metro Interstate Traffic Volume (UCI ML Repository)",
+    "source_type": "real_world",
+    "is_synthetic": false,
+    "source_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/00492/Metro_Interstate_Traffic_Volume.csv.gz",
+    "rows": 48204,
+    "downloaded_at_utc": "2026-12-07T06:11:43.643450+00:00"
+  },
+  "accidents": {
+    "dataset_name": "UK DfT Road Safety Accidents (Public Mirror)",
+    "source_type": "real_world",
+    "is_synthetic": false,
+    "source_url": "https://raw.githubusercontent.com/spandana-moha/road-accident-severity-predictor/main/Accident.csv",
+    "rows": 13962,
+    "downloaded_at_utc": "2026-12-07T06:11:44.789404+00:00"
+  }
+}
